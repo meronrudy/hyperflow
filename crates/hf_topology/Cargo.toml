@@ -1,0 +1,11 @@
+[package]
+name = "hf_topology"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+hf_core = { path = "../hf_core" }
+slotmap.workspace = true
+smallvec.workspace = true
+thiserror.workspace = true

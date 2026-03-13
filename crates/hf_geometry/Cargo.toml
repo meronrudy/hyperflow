@@ -1,0 +1,18 @@
+[package]
+name = "hf_geometry"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+hf_core = { path = "../hf_core" }
+hf_topology = { path = "../hf_topology" }
+slotmap.workspace = true
+thiserror.workspace = true
+
+[dependencies.faer]
+workspace = true
+optional = true
+
+[dev-dependencies]
+smallvec.workspace = true

@@ -1,0 +1,16 @@
+[package]
+name = "hf_kernel"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+hf_core = { path = "../hf_core" }
+hf_topology = { path = "../hf_topology" }
+hf_geometry = { path = "../hf_geometry" }
+hf_trace = { path = "../hf_trace" }
+slotmap.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+smallvec.workspace = true
